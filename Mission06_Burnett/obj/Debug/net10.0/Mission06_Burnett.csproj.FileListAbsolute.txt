@@ -199,8 +199,6 @@
 /Users/mikelleburnett/RiderProjects/WebApplication6/Mission06_Burnett/obj/Debug/net10.0/compressed/7xkgjauu0n-{0}-muycvpuwrr-muycvpuwrr.gz
 /Users/mikelleburnett/RiderProjects/WebApplication6/Mission06_Burnett/obj/Debug/net10.0/compressed/sng4wna2u8-{0}-87fc7y1x7t-87fc7y1x7t.gz
 /Users/mikelleburnett/RiderProjects/WebApplication6/Mission06_Burnett/obj/Debug/net10.0/compressed/904lj3qgkk-{0}-jfsiqqwiad-jfsiqqwiad.gz
-/Users/mikelleburnett/RiderProjects/WebApplication6/Mission06_Burnett/obj/Debug/net10.0/compressed/rymlp8nx44-{0}-q2f5g4cuhj-q2f5g4cuhj.gz
-/Users/mikelleburnett/RiderProjects/WebApplication6/Mission06_Burnett/obj/Debug/net10.0/compressed/vfcnfd0b51-{0}-q2f5g4cuhj-q2f5g4cuhj.gz
 /Users/mikelleburnett/RiderProjects/WebApplication6/Mission06_Burnett/obj/Debug/net10.0/staticwebassets.build.json
 /Users/mikelleburnett/RiderProjects/WebApplication6/Mission06_Burnett/obj/Debug/net10.0/staticwebassets.build.json.cache
 /Users/mikelleburnett/RiderProjects/WebApplication6/Mission06_Burnett/obj/Debug/net10.0/staticwebassets.development.json
@@ -212,3 +210,7 @@
 /Users/mikelleburnett/RiderProjects/WebApplication6/Mission06_Burnett/obj/Debug/net10.0/Mission06_Burnett.pdb
 /Users/mikelleburnett/RiderProjects/WebApplication6/Mission06_Burnett/obj/Debug/net10.0/Mission06_Burnett.genruntimeconfig.cache
 /Users/mikelleburnett/RiderProjects/WebApplication6/Mission06_Burnett/obj/Debug/net10.0/ref/Mission06_Burnett.dll
+/Users/mikelleburnett/RiderProjects/WebApplication6/Mission06_Burnett/obj/Debug/net10.0/Mission06_Burnett.sourcelink.json
+/Users/mikelleburnett/RiderProjects/WebApplication6/Mission06_Burnett/bin/Debug/net10.0/JoelHiltonMovieCollection.sqlite
+/Users/mikelleburnett/RiderProjects/WebApplication6/Mission06_Burnett/obj/Debug/net10.0/compressed/rymlp8nx44-{0}-nxx51w0m2s-nxx51w0m2s.gz
+/Users/mikelleburnett/RiderProjects/WebApplication6/Mission06_Burnett/obj/Debug/net10.0/compressed/vfcnfd0b51-{0}-nxx51w0m2s-nxx51w0m2s.gz

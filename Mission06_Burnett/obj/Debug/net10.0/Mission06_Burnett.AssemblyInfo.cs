@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Mission06_Burnett")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c438e8ccbdbe1211895ee6eda372740ddf4f0758")]
 [assembly: System.Reflection.AssemblyProductAttribute("Mission06_Burnett")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Mission06_Burnett")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

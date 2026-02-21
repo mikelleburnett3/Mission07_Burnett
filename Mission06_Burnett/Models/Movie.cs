@@ -6,29 +6,36 @@ namespace Mission06_Burnett.Models
     {
         [Key]
         [Required]
-        public int MovieId { get; set; }
+        public int MovieId { get; set; } // Ordinal 0
 
         [Required]
-        public string Category { get; set; }
+        public int CategoryId { get; set; } // Ordinal 1
 
         [Required]
-        public string Title { get; set; }
+        public string Title { get; set; } // Ordinal 2
 
         [Required]
-        public int Year { get; set; }
+        [Range(1888, 2100)]
+        public int Year { get; set; } // Ordinal 3
 
         [Required]
-        public string Director { get; set; }
+        public string? Director { get; set; } // Ordinal 4
 
         [Required]
-        public string Rating { get; set; }
+        public string? Rating { get; set; } // Ordinal 5
 
-        // Optional fields - no [Required] tag needed 
-        public bool Edited { get; set; }
+        [Required]
+        public bool Edited { get; set; } // Ordinal 6
 
-        public string? LentTo { get; set; } 
+        public string? LentTo { get; set; } // Ordinal 7
 
-        [MaxLength(25)] // Requirement for character limit 
-        public string? Notes { get; set; }
+        [Required]
+        public bool CopiedToPlex { get; set; } // Ordinal 8
+
+        [MaxLength(25)]
+        public string? Notes { get; set; } // Ordinal 9
+
+        // Navigation property
+        public Category? Category { get; set; }
     }
 }
